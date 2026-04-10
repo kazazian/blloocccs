@@ -24,7 +24,7 @@ body {
 .left{
     display: flex;
     flex-direction: column;
-    width: 520px;
+    width: 500px;
     justify-content: flex-start;
     height: 1233px;
 }
@@ -62,7 +62,7 @@ body {
 }
 
 #six{
-    min-height: 324px;
+    height: 324px;
 }
 
 #seven{
@@ -82,7 +82,8 @@ body {
 .bottomMobile{
     display: none;
 }
-@media (max-width: 1400px){
+
+@media (max-width: 1600px){
   .all{
     flex-direction: column-reverse;
   }
@@ -100,14 +101,29 @@ body {
 }
 }
 @media (max-width: 1000px){
-
+  
   .bottomMobile{
     flex-direction: row;
     display: flex;
   }
-  .mobileRight{
-    flex-direction: column;
+  .desktopLeft{
+    display: none;
   }
+  .mobileLeft{
+    display: flex;
+    flex-direction: column;
+    height: 869px;
+  }
+  .bottomRight{
+    display: none;
+  }
+  #sevenM{
+    height: 869px;
+}
+#first{
+    flex:2
+}
+
 
 
  
